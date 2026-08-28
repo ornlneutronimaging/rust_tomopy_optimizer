@@ -550,6 +550,7 @@ impl eframe::App for OptimizerApp {
                 });
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                     crate::theme::toggle_button(ui);
+                    crate::zoom::toggle_button(ui);
                     ui.separator();
                     for tex in logos.iter() {
                         ui.add(egui::Image::from_texture(tex).max_height(LOGO_MAX_HEIGHT));
